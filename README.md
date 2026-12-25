@@ -161,6 +161,7 @@ Leetcode solved questions
 | [0260-single-number-iii](https://github.com/ayhm23/Leetcode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/ayhm23/Leetcode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/ayhm23/Leetcode/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/ayhm23/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1873-longest-nice-substring](https://github.com/ayhm23/Leetcode/tree/master/1873-longest-nice-substring) |
 ## Sliding Window
 |  |
@@ -526,6 +527,7 @@ Leetcode solved questions
 | [0543-diameter-of-binary-tree](https://github.com/ayhm23/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/ayhm23/Leetcode/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/ayhm23/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ayhm23/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/ayhm23/Leetcode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/ayhm23/Leetcode/tree/master/0733-flood-fill) |
 | [0744-network-delay-time](https://github.com/ayhm23/Leetcode/tree/master/0744-network-delay-time) |
@@ -719,6 +721,7 @@ Leetcode solved questions
 | [0542-01-matrix](https://github.com/ayhm23/Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ayhm23/Leetcode/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/ayhm23/Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/ayhm23/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/ayhm23/Leetcode/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/ayhm23/Leetcode/tree/master/0733-flood-fill) |
 | [0744-network-delay-time](https://github.com/ayhm23/Leetcode/tree/master/0744-network-delay-time) |
@@ -881,6 +884,7 @@ Leetcode solved questions
 | [0319-bulb-switcher](https://github.com/ayhm23/Leetcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/ayhm23/Leetcode/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ayhm23/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/ayhm23/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1025-divisor-game](https://github.com/ayhm23/Leetcode/tree/master/1025-divisor-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ayhm23/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ayhm23/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
