@@ -1033,6 +1033,7 @@ Leetcode solved questions
 | [0133-clone-graph](https://github.com/ayhm23/Leetcode/tree/master/0133-clone-graph) |
 | [0210-course-schedule-ii](https://github.com/ayhm23/Leetcode/tree/master/0210-course-schedule-ii) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/ayhm23/Leetcode/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1791-find-center-of-star-graph](https://github.com/ayhm23/Leetcode/tree/master/1791-find-center-of-star-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ayhm23/Leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Number Theory
 |  |
